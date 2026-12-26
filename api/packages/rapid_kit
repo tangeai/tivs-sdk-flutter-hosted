@@ -1,13 +1,13 @@
 {
   "name": "rapid_kit",
   "latest": {
-    "version": "1.9.0",
-    "archive_url": "https://github.com/tangeai/tivs-sdk-flutter-hosted/releases/download/v1.9.0/rapid_kit-1.9.0.tar.gz",
-    "archive_sha256": "cf2ec472cb0245dcc1836e11cbdc53d58831b85ebcc0a758895f2d0db02b70a1",
+    "version": "1.9.1",
+    "archive_url": "https://github.com/tangeai/tivs-sdk-flutter-hosted/releases/download/v1.9.1/rapid_kit-1.9.1.tar.gz",
+    "archive_sha256": "89feee95f833d5129bf4ec4eaefc969d2b3a43149d951a309148baad31205256",
     "pubspec": {
       "name": "rapid_kit",
       "description": "RAPID = Real-time Audio-visual Platform for IoT Device",
-      "version": "1.9.0",
+      "version": "1.9.1",
       "homepage": "https://tange.ai/",
       "environment": {
         "sdk": ">=2.19.6 <4.0.0",
@@ -924,6 +924,67 @@
         "name": "rapid_kit",
         "description": "RAPID = Real-time Audio-visual Platform for IoT Device",
         "version": "1.9.0",
+        "homepage": "https://tange.ai/",
+        "environment": {
+          "sdk": ">=2.19.6 <4.0.0",
+          "flutter": ">=2.5.0"
+        },
+        "dependencies": {
+          "flutter": {
+            "sdk": "flutter"
+          },
+          "flutter_web_plugins": {
+            "sdk": "flutter"
+          },
+          "plugin_platform_interface": "^2.0.2",
+          "async": "^2.5.0",
+          "ffi": "^2.0.2",
+          "path": "^1.8.2",
+          "meta": "^1.8.0",
+          "qr_flutter": "^4.1.0"
+        },
+        "dev_dependencies": {
+          "flutter_lints": "^2.0.0",
+          "flutter_test": {
+            "sdk": "flutter"
+          }
+        },
+        "flutter": {
+          "plugin": {
+            "platforms": {
+              "android": {
+                "package": "com.tange.ai.rapid_kit",
+                "pluginClass": "RapidKitPlugin"
+              },
+              "ios": {
+                "pluginClass": "RapidKitPlugin"
+              },
+              "macos": {
+                "pluginClass": "RapidKitPlugin"
+              },
+              "windows": {
+                "pluginClass": "RapidKitPluginCApi"
+              },
+              "linux": {
+                "pluginClass": "RapidKitPlugin"
+              },
+              "ohos": {
+                "package": "com.tange.ai.rapid_kit",
+                "pluginClass": "RapidKitPlugin"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "version": "1.9.1",
+      "archive_url": "https://github.com/tangeai/tivs-sdk-flutter-hosted/releases/download/v1.9.1/rapid_kit-1.9.1.tar.gz",
+      "archive_sha256": "89feee95f833d5129bf4ec4eaefc969d2b3a43149d951a309148baad31205256",
+      "pubspec": {
+        "name": "rapid_kit",
+        "description": "RAPID = Real-time Audio-visual Platform for IoT Device",
+        "version": "1.9.1",
         "homepage": "https://tange.ai/",
         "environment": {
           "sdk": ">=2.19.6 <4.0.0",
