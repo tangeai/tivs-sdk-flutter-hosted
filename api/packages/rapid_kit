@@ -1037,6 +1037,67 @@
           }
         }
       }
+    },
+    {
+      "version": "1.10.0-rc.1",
+      "archive_url": "https://icam-media-cloud-user-public.oss-cn-shenzhen.aliyuncs.com/RAPID_RELEASE/sdk/flutter/v1.10.0-rc.1/rapid_kit-1.10.0-rc.1.tar.gz",
+      "archive_sha256": "3f4dedf15d16d1f23cdc8b81ac68b002b01826cdad9f2c12f680015151076836",
+      "pubspec": {
+        "name": "rapid_kit",
+        "description": "RAPID = Real-time Audio-visual Platform for IoT Device",
+        "version": "1.10.0-rc.1",
+        "homepage": "https://tange.ai/",
+        "environment": {
+          "sdk": ">=2.19.6 <4.0.0",
+          "flutter": ">=2.5.0"
+        },
+        "dependencies": {
+          "flutter": {
+            "sdk": "flutter"
+          },
+          "flutter_web_plugins": {
+            "sdk": "flutter"
+          },
+          "plugin_platform_interface": "^2.0.2",
+          "async": "^2.5.0",
+          "ffi": "^2.0.2",
+          "path": "^1.8.2",
+          "meta": "^1.8.0",
+          "qr_flutter": "^4.1.0"
+        },
+        "dev_dependencies": {
+          "flutter_lints": "^2.0.0",
+          "flutter_test": {
+            "sdk": "flutter"
+          }
+        },
+        "flutter": {
+          "plugin": {
+            "platforms": {
+              "android": {
+                "package": "com.tange.ai.rapid_kit",
+                "pluginClass": "RapidKitPlugin"
+              },
+              "ios": {
+                "pluginClass": "RapidKitPlugin"
+              },
+              "macos": {
+                "pluginClass": "RapidKitPlugin"
+              },
+              "windows": {
+                "pluginClass": "RapidKitPluginCApi"
+              },
+              "linux": {
+                "pluginClass": "RapidKitPlugin"
+              },
+              "ohos": {
+                "package": "com.tange.ai.rapid_kit",
+                "pluginClass": "RapidKitPlugin"
+              }
+            }
+          }
+        }
+      }
     }
   ]
 }
